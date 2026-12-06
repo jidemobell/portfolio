@@ -2,7 +2,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Code, Guitar, Lightbulb, Users } from 'lucide-react';
+import { Code, Lightbulb, Users } from 'lucide-react';
 
 const About: React.FC = () => {
   const { ref, inView } = useInView({
@@ -44,13 +44,9 @@ const About: React.FC = () => {
             <p>
               Before enterprise software I ran multi-site networks and data centres, then joined an
               early-stage AI SaaS as a founding engineer. That path is why I debug the whole system
-              rather than one layer of it. Outside work I build and ship my own software — a listing
-              monitor that reads email instead of scraping, and a dating platform with AI-assisted
-              matching.
-            </p>
-            <p>
-              When I'm not coding, you'll find me with my guitar, exploring the intersection of 
-              creativity and logic that drives both music and programming.
+              rather than one layer of it. I'm also continuously developing a technology and innovation
+              practice — hands-on learning and prototyping that serves as an extension of how best I
+              can drive work.
             </p>
           </motion.div>
 
@@ -78,18 +74,11 @@ const About: React.FC = () => {
             <div className="highlight-item">
               <Users className="highlight-icon" />
               <div>
-                <h4>Entrepreneurship</h4>
-                <p>Founding-engineer experience and independent builds</p>
+                <h4>Innovation Practice</h4>
+                <p>Continuous learning and prototyping that strengthens delivery</p>
               </div>
             </div>
             
-            <div className="highlight-item">
-              <Guitar className="highlight-icon" />
-              <div>
-                <h4>Music</h4>
-                <p>Guitar enthusiast finding harmony in creativity</p>
-              </div>
-            </div>
           </motion.div>
         </div>
       </div>
