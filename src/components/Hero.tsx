@@ -18,7 +18,7 @@ const Hero: React.FC = () => {
           transition={{ duration: 0.5 }}
           className="hero-avatar"
         >
-          <img src={profileImage} alt="Jide Mobell" className="profile-image" />
+          <img src={profileImage} alt="Jide Olaniyan" className="profile-image" />
         </motion.div>
         
         <motion.div
@@ -33,7 +33,7 @@ const Hero: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="hero-name"
           >
-            Jide Mobell
+            Jide Olaniyan
           </motion.h1>
           
           <motion.div
