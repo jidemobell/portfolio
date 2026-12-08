@@ -17,12 +17,12 @@ const projects = [
     icon: '/project-icons/bauta.svg',
     description: 'Embeddable blog discussions with masked identities and creator moderation.',
   },
-  {
-    name: 'Packet Cruise',
-    url: 'https://packetcruise.pages.dev/',
-    icon: '/project-icons/packet-cruise.svg',
-    description: 'An interactive learning journey through networking, from switching to future fabrics.',
-  },
+  // {
+  //   name: 'Packet Cruise',
+  //   url: 'https://packetcruise.pages.dev/',
+  //   icon: '/project-icons/packet-cruise.svg',
+  //   description: 'An interactive learning journey through networking, from switching to future fabrics.',
+  // },
   {
     name: 'Packet Cruise Studio',
     url: 'https://packetcruisestudio.pages.dev/',
