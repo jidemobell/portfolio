@@ -22,6 +22,15 @@ const Research: React.FC = () => {
 
   const researchProjects: ResearchProject[] = [
     {
+      title: "The Script Has Invariants",
+      category: "Independent Exploration",
+      description: "A specification for treating the physical claims in a narrative script as machine-checkable constraints: a character cannot cross a region in six hours, quote a text not yet written, or appear after their own death. Script tools format text and type-check code, but nothing type-checks the physics and chronology of a story. Specified before implementation, with a numbered diagnostic format borrowed from compilers; no results yet.",
+      status: "Specification",
+      technologies: ["Constraint Modelling", "Static Analysis", "Narrative Systems", "Type Checking"],
+      link: "https://research-aperture.pages.dev/",
+      linkLabel: "Read the research notes",
+    },
+    {
       title: "When the Model Learns the Policy",
       category: "Research",
       description: "A specified study of exposure bias in reciprocal matching: a ranking system learns from outcomes it produced itself, so the model can end up learning its own allocation rather than anyone's preference. The data-generating process is frozen and pre-registered; no results yet.",
@@ -45,15 +54,6 @@ const Research: React.FC = () => {
       technologies: ["Analytics", "Data Provenance", "Python"],
       link: "https://javamasteringhouse.pages.dev/",
       linkLabel: "Open the Learning Lab",
-    },
-    {
-      title: "The Script Has Invariants",
-      category: "Independent Exploration",
-      description: "A specification for treating the physical claims in a narrative script as machine-checkable constraints: a character cannot cross a region in six hours, quote a text not yet written, or appear after their own death. Script tools format text and type-check code, but nothing type-checks the physics and chronology of a story. Specified before implementation, with a numbered diagnostic format borrowed from compilers; no results yet.",
-      status: "Specification",
-      technologies: ["Constraint Modelling", "Static Analysis", "Narrative Systems", "Type Checking"],
-      link: "https://research-aperture.pages.dev/",
-      linkLabel: "Read the research notes",
     },
   ];
 
