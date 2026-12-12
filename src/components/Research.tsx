@@ -52,6 +52,8 @@ const Research: React.FC = () => {
       description: "A specification for treating the physical claims in a narrative script as machine-checkable constraints: a character cannot cross a region in six hours, quote a text not yet written, or appear after their own death. Script tools format text and type-check code, but nothing type-checks the physics and chronology of a story. Specified before implementation, with a numbered diagnostic format borrowed from compilers; no results yet.",
       status: "Specification",
       technologies: ["Constraint Modelling", "Static Analysis", "Narrative Systems", "Type Checking"],
+      link: "https://research-aperture.pages.dev/",
+      linkLabel: "Read the research notes",
     },
   ];
 
