@@ -484,6 +484,11 @@ section {
   color: #22c55e;
 }
 
+.status-specification {
+  background: rgba(167, 139, 250, 0.1);
+  color: #a78bfa;
+}
+
 .research-title {
   font-size: 1.125rem;
   font-weight: 400;

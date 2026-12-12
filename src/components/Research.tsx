@@ -46,6 +46,13 @@ const Research: React.FC = () => {
       link: "https://javamasteringhouse.pages.dev/",
       linkLabel: "Open the Learning Lab",
     },
+    {
+      title: "The Script Has Invariants",
+      category: "Independent Exploration",
+      description: "A specification for treating the physical claims in a narrative script as machine-checkable constraints: a character cannot cross a region in six hours, quote a text not yet written, or appear after their own death. Script tools format text and type-check code, but nothing type-checks the physics and chronology of a story. Specified before implementation, with a numbered diagnostic format borrowed from compilers; no results yet.",
+      status: "Specification",
+      technologies: ["Constraint Modelling", "Static Analysis", "Narrative Systems", "Type Checking"],
+    },
   ];
 
   const fadeInUp = {
