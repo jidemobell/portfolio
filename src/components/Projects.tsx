@@ -25,9 +25,9 @@ const projects = [
   // },
   {
     name: 'Packet Cruise Studio',
-    url: 'https://packetcruisestudio.pages.dev/',
+    url: 'https://packetcruise.com',
     icon: '/project-icons/packet-cruise-studio.svg',
-    description: 'Build network topologies and explore packet forwarding in a visual browser simulator.',
+    description: 'A browser bench for network engineering ideas — cable a topology, ping across it, and read the decision each device made.',
   },
 ];
 

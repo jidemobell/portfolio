@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Mail, MessageSquare, Send } from 'lucide-react';
+import { BookOpen, Mail, MessageSquare, Send } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const { ref, inView } = useInView({
@@ -29,6 +29,13 @@ const Contact: React.FC = () => {
       description: "Discuss opportunities and ideas",
       action: "https://linkedin.com/in/jidemobell",
       label: "Connect on LinkedIn"
+    },
+    {
+      icon: <BookOpen size={24} />,
+      title: "Writing",
+      description: "Notes on networks, reliability and tooling",
+      action: "https://dev.to/jidemobell",
+      label: "Read on dev.to"
     }
   ];
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ChevronDown, Github, Linkedin, Mail } from 'lucide-react';
+import { BookOpen, ChevronDown, Github, Linkedin, Mail } from 'lucide-react';
 import developerSvg from '../assets/developer.svg';
 import profileImage from '../assets/profile.jpg';
 
@@ -67,6 +67,9 @@ const Hero: React.FC = () => {
             </a>
             <a href="https://linkedin.com/in/jidemobell" target="_blank" rel="noopener noreferrer" className="hero-link">
               <Linkedin size={24} />
+            </a>
+            <a href="https://dev.to/jidemobell" target="_blank" rel="noopener noreferrer" className="hero-link">
+              <BookOpen size={24} />
             </a>
             <a href="mailto:jidemobell@gmail.com" className="hero-link">
               <Mail size={24} />
