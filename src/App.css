@@ -529,7 +529,25 @@ section {
   color: #cccccc;
 }
 
+.research-more {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #aaaaaa;
+  font-weight: 300;
+}
+
+.research-more a {
+  color: #cccccc;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.research-more a:hover {
+  color: #ffffff;
+}
+
 .research-cta {
+  margin-top: 2rem;
   text-align: center;
   background: rgba(255, 255, 255, 0.02);
   color: #ffffff;

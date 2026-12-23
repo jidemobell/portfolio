@@ -27,7 +27,7 @@ const Research: React.FC = () => {
       description: "A specification for treating the physical claims in a narrative script as machine-checkable constraints: a character cannot cross a region in six hours, quote a text not yet written, or appear after their own death. Script tools format text and type-check code, but nothing type-checks the physics and chronology of a story. Specified before implementation, with a numbered diagnostic format borrowed from compilers; no results yet.",
       status: "Specification",
       technologies: ["Constraint Modelling", "Static Analysis", "Narrative Systems", "Type Checking"],
-      link: "https://research-aperture.pages.dev/",
+      link: "https://research-aperture.pages.dev/the-script-has-invariants",
       linkLabel: "Read the research notes",
     },
     {
@@ -36,24 +36,17 @@ const Research: React.FC = () => {
       description: "A specified study of exposure bias in reciprocal matching: a ranking system learns from outcomes it produced itself, so the model can end up learning its own allocation rather than anyone's preference. The data-generating process is frozen and pre-registered; no results yet.",
       status: "Specification",
       technologies: ["Machine Learning", "Recommenders", "Exposure Bias", "Simulation"],
-      link: "https://research-aperture.pages.dev/",
+      link: "https://research-aperture.pages.dev/when-the-model-learns-the-policy",
       linkLabel: "Read the specification",
     },
     {
       title: "Neural Rhythm Generation",
       category: "Machine Learning",
-      description: "An exploratory generative-music experiment: building a royalty-free MIDI groove pipeline, normalizing patterns into a training set, and training a small model to produce genre-true rhythms for a learner-focused jazz backing app.",
+      description: "An exploratory generative-music experiment: building a royalty-free MIDI groove pipeline, normalizing patterns into a training set, and training a small model to produce rhythms for a learner-focused jazz backing app. Pipeline built; not yet benchmarked against a baseline.",
       status: "Prototype",
       technologies: ["Python", "MIDI", "Machine Learning", "Music Generation"],
-    },
-    {
-      title: "The Dataset Is a Claim",
-      category: "Independent Exploration",
-      description: "An analytics exercise turned forensic: reconciling a \"clean\" real-estate dataset against its three raw sources found 364 of 2,100 rows had been silently dropped, and a currency conversion applied at a rate nobody recorded. The exploration is about what can and cannot be concluded afterwards.",
-      status: "Ongoing",
-      technologies: ["Analytics", "Data Provenance", "Python"],
-      link: "https://javamasteringhouse.pages.dev/",
-      linkLabel: "Open the Learning Lab",
+      link: "https://research-aperture.pages.dev/neural-rhythm-generation",
+      linkLabel: "Read the research note",
     },
   ];
 
@@ -138,15 +131,31 @@ const Research: React.FC = () => {
           ))}
         </div>
 
+        <motion.p
+          {...fadeInUp}
+          transition={{ delay: 0.7 }}
+          className="research-more"
+        >
+          Hands-on analytics and engineering tracks live in the Learning Lab —{' '}
+          <a
+            href="https://javamasteringhouse.pages.dev/track/calibre"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            start with Calibre
+          </a>
+          .
+        </motion.p>
+
         <motion.div
           {...fadeInUp}
           transition={{ delay: 0.8 }}
           className="research-cta"
         >
-          <h3>Interested in the Thinking Behind the Product?</h3>
+          <h3>Interested in the Thinking Behind the Work?</h3>
           <p>
-            I am open to thoughtful conversations about product design,
-            behavioral signals, and applied experimentation in software.
+            I am open to thoughtful conversations about recommendation systems,
+            data provenance, and applied experimentation in software.
           </p>
           <a href="#contact" className="cta-button">
             Get In Touch
