@@ -24,10 +24,10 @@ const projects = [
   //   description: 'An interactive learning journey through networking, from switching to future fabrics.',
   // },
   {
-    name: 'Packet Cruise Studio',
+    name: 'PacketCruise Bench',
     url: 'https://packetcruise.com',
-    icon: '/project-icons/packet-cruise-studio.svg',
-    description: 'A browser bench for network engineering ideas — cable a topology, ping across it, and read the decision each device made.',
+    icon: '/project-icons/packetcruise-bench.svg',
+    description: 'A native macOS app for running real GNS3 network labs — no Qt, no browser tab, no Electron.',
   },
   {
     name: 'Lemma',

@@ -15,7 +15,7 @@ test('renders the profile name and main sections', () => {
     'href',
     'https://bautaui.pages.dev/'
   );
-  expect(screen.getByRole('link', { name: /packet cruise studio/i })).toHaveAttribute(
+  expect(screen.getByRole('link', { name: /packetcruise bench/i })).toHaveAttribute(
     'href',
     'https://packetcruise.com'
   );
