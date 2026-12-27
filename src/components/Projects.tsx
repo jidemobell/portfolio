@@ -29,6 +29,12 @@ const projects = [
     icon: '/project-icons/packet-cruise-studio.svg',
     description: 'A browser bench for network engineering ideas — cable a topology, ping across it, and read the decision each device made.',
   },
+  {
+    name: 'Lemma',
+    url: 'https://lemma.atensai.com',
+    icon: '/project-icons/lemma.svg',
+    description: 'A local-first research workspace — follow a question from idea to evidence to a checked claim.',
+  },
 ];
 
 const Projects: React.FC = () => {
@@ -48,7 +54,7 @@ const Projects: React.FC = () => {
         >
           <h2 className="section-title">Selected Projects</h2>
           <p className="section-subtitle">
-            Products and tools built across software and networking.
+            Products and tools built across software, research and networking.
           </p>
         </motion.div>
 

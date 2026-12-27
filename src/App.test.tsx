@@ -19,6 +19,10 @@ test('renders the profile name and main sections', () => {
     'href',
     'https://packetcruise.com'
   );
+  expect(screen.getByRole('link', { name: /lemma/i })).toHaveAttribute(
+    'href',
+    'https://lemma.atensai.com'
+  );
   expect(screen.getByRole('link', { name: /writing/i })).toHaveAttribute(
     'href',
     'https://dev.to/jidemobell'
