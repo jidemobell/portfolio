@@ -26,7 +26,7 @@ const About: React.FC = () => {
         >
           <h2 className="section-title">About Me</h2>
           <p className="section-subtitle">
-            A blend of technology, creativity, and entrepreneurial spirit
+            Engineering depth, systems thinking, and a builder's curiosity
           </p>
         </motion.div>
 
@@ -37,16 +37,18 @@ const About: React.FC = () => {
             className="about-text"
           >
             <p>
-              I'm a passionate software developer currently working at IBM, where I contribute to 
-              cutting-edge enterprise solutions. My journey in technology spans full-stack development, 
-              with expertise in modern frameworks and cloud technologies.
+              I'm a passionate engineer currently working at IBM, where I contribute to cutting-edge
+              enterprise solutions. My journey in technology spans full-stack development, cloud
+              technologies and production infrastructure — and I'm at my best on problems that cross
+              teams, layers and systems.
             </p>
             <p>
               Before enterprise software I ran multi-site networks and data centres, then joined an
               early-stage AI SaaS as a founding engineer. That path is why I debug the whole system
-              rather than one layer of it. I'm also continuously developing a technology and innovation
-              practice — hands-on learning and prototyping that serves as an extension of how best I
-              can drive work.
+              rather than one layer of it, and why I'm at home owning work end to end — from the first
+              vague question to a reliable outcome. I'm also continuously developing a technology and
+              innovation practice — hands-on learning and prototyping that serves as an extension of
+              how best I can drive work.
             </p>
           </motion.div>
 
@@ -58,24 +60,24 @@ const About: React.FC = () => {
             <div className="highlight-item">
               <Code className="highlight-icon" />
               <div>
-                <h4>Software Development</h4>
-                <p>Full-stack development with modern technologies</p>
+                <h4>Software Engineering</h4>
+                <p>Full-stack development across modern frameworks and cloud technologies</p>
               </div>
             </div>
             
             <div className="highlight-item">
               <Lightbulb className="highlight-icon" />
               <div>
-                <h4>Innovation</h4>
-                <p>Turning research and ideas into practical solutions</p>
+                <h4>Systems Thinking</h4>
+                <p>From networks and data centres to cloud software, debugging the whole stack</p>
               </div>
             </div>
             
             <div className="highlight-item">
               <Users className="highlight-icon" />
               <div>
-                <h4>Innovation Practice</h4>
-                <p>Continuous learning and prototyping that strengthens delivery</p>
+                <h4>Cross-functional Delivery</h4>
+                <p>Working across teams to take ambiguous problems to shipped outcomes</p>
               </div>
             </div>
             
