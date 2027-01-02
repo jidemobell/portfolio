@@ -22,7 +22,7 @@ function App() {
           <nav className="site-footer-links" aria-label="Elsewhere">
             <a
               className="site-footer-link"
-              href="https://lab.jidemobell.com"
+              href="https://labs.jidemobell.com"
               target="_blank"
               rel="noopener noreferrer"
             >

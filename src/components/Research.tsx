@@ -138,7 +138,7 @@ const Research: React.FC = () => {
         >
           Hands-on analytics and engineering tracks live in the Learning Lab —{' '}
           <a
-            href="https://javamasteringhouse.pages.dev/track/calibre"
+            href="https://labs.jidemobell.com/track/calibre"
             target="_blank"
             rel="noopener noreferrer"
           >
