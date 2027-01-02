@@ -50,6 +50,14 @@ body {
   color: #aaaaaa;
 }
 
+.site-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
